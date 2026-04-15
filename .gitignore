@@ -1,16 +1,49 @@
+# Dependencies
 node_modules/
-dist/
-.env
-.env.local
 .venv/
 venv/
+env/
 __pycache__/
 *.pyc
-.pytest_cache/
+
+# Build and dist
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and OS
 .DS_Store
 .vscode/
+.idea/
+*.swp
 
-# Local DB files
+# Testing and Coverage
+.pytest_cache/
+coverage/
+.nyc_output/
+
+# Logs and DB
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 *.db
 *.sqlite3
+
+# Local application specific
 detected_targets.json
+frontend/node_modules/
+frontend/dist/
+backend/venv/
+backend/__pycache__/
+backend/Mission_Logs/
+backend/Mission_Recordings/
+backend/dji_thermal_sdk_v1.5_20240506/
